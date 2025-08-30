@@ -1,0 +1,47 @@
+{
+    "homepage_url": "https://www.shein.co.uk/",
+    "delay_between_requests": 3,
+  
+    "categories": {
+      "container_selector": ".bs-nav__content-inner",
+      "item_selector": "a.bs-nav__cate-link"
+    },
+  
+    "product_list": {
+      "item_selector": ".product-card",
+      "link_selector": ".product-card__bottom-wrapper .product-card__goods-title-container a ",
+      "sales_selector": "div.product-card__sales-label"
+    },
+
+    "pagination": {
+        "type": "next_button",
+        "selector": ".sui-pagination__next",
+        "scroll_delay": 3
+      },
+  
+    "product_details": {
+      "title": "span.fsp-element",
+      "price": "p.productDiscountInfo__retail",
+      "final_price": ".productPrice__main > span",
+      "discount": "div.productDiscountPercent",
+      "description_button": "[da-eid='dsvoq43s8v'] .head-icon path",
+      "description": "div.product-intro__attr-wrap",
+      "rating": "div.rate-num",
+      "quantity": ".product-intro__qty-item-common span.nowrap-text"
+    },
+  
+    "reviews": {
+        "container_selector": ".common-reviews__list",
+        "review_item_selector": ".j-expose__common-reviews__list-item",
+        "pagination": {
+          "type": "load_more_button",
+          "selector": ".common-reviews__paginationBox .sui-pagination .sui-pagination__next",
+          "scroll_delay": 1.5
+        },
+        "fields": {
+          "date": ".common-reviews-new__top-baseinfo .date",
+          "text": "div.rate-des",
+          "author": "div.nikename"
+        }
+    }
+}

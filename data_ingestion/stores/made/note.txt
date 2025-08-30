@@ -1,0 +1,1 @@
+python3 main.py -c next.json -o next_data

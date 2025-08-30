@@ -1,0 +1,30 @@
+{
+  "homepage_url": "https://uk.checkout.gymshark.com/",
+  "delay_between_requests": 3,
+
+  "product_details": {
+    "title": "h1.product-information_title__PGbQD",
+    "final_price": "[data-locator-id='pdp-totalValue-read']",
+    "description": "[data-locator-id='infoSheet-content-description-read']",
+    "rating": ".reviews-summary_rating__7rwf5",
+    "status": "[data-locator-id='pdp-productTag-out-of-stock-read']"
+
+  },
+
+  "reviews": {
+    "container_selector": "[data-testid='reviews__comments']",
+    "max_reviews": 10,
+    "review_item_selector": ".review-card_card__wt5sj",
+    "pagination": {
+      "type": "load_more_button",
+      "selector": "[data-testid='load-more-comments']",
+      "scroll_delay": 1.5
+    },
+    "fields": {
+      "rating": ".review-card_rating--score__hjzkx",
+      "date": ".review-card_rating--time__qfE4D",
+      "text": ".review-card_review--content__8UDHw",
+      "author": "[aria-label='Author of the review']"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "completed_categories": [
+    "Laundry",
+    "Washing machines",
+    "Washer dryers",
+    "Tumble dryers",
+    "Laundry accessories",
+    "Refrigeration",
+    "Fridge freezers",
+    "American style fridge freezers"
+  ],
+  "current_category": "Slim American-style fridge freezers",
+  "completed_subcategories": [
+    "Laundry::MAIN",
+    "Laundry::Washing machines",
+    "Washing machines::MAIN",
+    "Washer dryers::MAIN",
+    "Washer dryers::Washing machines",
+    "Tumble dryers::MAIN",
+    "Laundry accessories::MAIN",
+    "Refrigeration::MAIN",
+    "Fridge freezers::MAIN",
+    "American style fridge freezers::MAIN"
+  ],
+  "current_subcategory": null,
+  "last_page_processed": 0,
+  "scraped_product_urls": [],
+  "total_products_scraped": 0,
+  "last_update": "2025-07-19T15:21:34.172244",
+  "session_start": "2025-07-19T15:12:42.078955",
+  "instance_id": "8279c642"
+}

@@ -1,0 +1,584 @@
+{
+  "search_metadata": {
+    "query": "kids toy",
+    "category_ids": null,
+    "limit": 3,
+    "timestamp": "2025-07-13T16:55:25.183019",
+    "marketplace": "EBAY_GB",
+    "items_found": 3
+  },
+  "total": 427808,
+  "items": [
+    {
+      "item_id": "v1|317074014196|615533385496",
+      "title": "Robot Toys For Boys Kids Toddler Robot Boys 3 4 5 6 7 8 9 Year Old Age Cool Gift",
+      "subtitle": null,
+      "short_description": "FLASH LIGHTING DISPLAY - Robot has a variety of LED flashing light, Face light, Arm light, the colorful lighting display with dance moves.When the robot encounters an obstacle, it can automatically change direction without being hindered.",
+      "item_href": "https://api.ebay.com/buy/browse/v1/item/v1%7C317074014196%7C615533385496",
+      "item_web_url": "https://www.ebay.co.uk/itm/317074014196?_skw=kids+toy&hash=item49d3157ff4:g:kFoAAeSw-KRocKkd",
+      "item_group_href": "https://api.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=317074014196",
+      "item_group_type": "SELLER_DEFINED_VARIATIONS",
+      "price": "11.47",
+      "currency": "GBP",
+      "additional_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/g58AAeSwjdJocKkg/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/evIAAeSwycpocKkj/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/3joAAeSw4oZocKkl/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/hx4AAeSwK2tocKkp/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/f3UAAeSw585ocKkr/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/fVcAAeSwk-BocKks/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/lFwAAeSwDztocKkw/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/cJgAAeSw9qdocKkx/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/LiMAAeSwFfNocKk0/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/~WcAAeSw4H5ocKk4/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/jPcAAeSwPxJocKk6/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/IxYAAeSw4chocKk7/s-l225.jpg"
+        }
+      ],
+      "adult_only": false,
+      "age_group": null,
+      "authenticity_guarantee": null,
+      "authenticity_verification": null,
+      "available_coupons": false,
+      "bid_count": null,
+      "buying_options": [
+        "FIXED_PRICE"
+      ],
+      "categories": [
+        {
+          "categoryId": "80546",
+          "categoryName": "Creative Toys & Activities"
+        },
+        {
+          "categoryId": "220",
+          "categoryName": "Toys & Games"
+        }
+      ],
+      "category_id": null,
+      "category_id_path": null,
+      "category_path": null,
+      "condition": "New",
+      "condition_id": "1000",
+      "condition_description": null,
+      "current_bid_price": null,
+      "distance_from_pickup_location": null,
+      "energy_efficiency_class": null,
+      "epid": null,
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/kFoAAeSw-KRocKkd/s-l225.jpg"
+      },
+      "thumbnail_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/kFoAAeSw-KRocKkd/s-l960.jpg"
+        }
+      ],
+      "item_location": {
+        "country": "FR"
+      },
+      "pickup_options": [],
+      "marketing_price": null,
+      "qualified_programs": [],
+      "quantity_limit_per_buyer": null,
+      "seller": {
+        "username": "kyccc33",
+        "feedbackPercentage": "95.5",
+        "feedbackScore": 163,
+        "sellerAccountType": "BUSINESS"
+      },
+      "seller_item_revision": null,
+      "shipping_options": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "GBP"
+          }
+        }
+      ],
+      "unit_price": null,
+      "unit_pricing_measure": null,
+      "watch_count": null,
+      "item_creation_date": "2025-07-11T06:03:41.000Z",
+      "item_end_date": null,
+      "listing_marketplace_id": "EBAY_GB",
+      "priority_listing": false,
+      "top_rated_buying_experience": false,
+      "tyre_label_image_url": null,
+      "legacy_item_id": "317074014196",
+      "lot_size": null,
+      "seller_feedback_score": 163,
+      "seller_feedback_percentage": "95.5",
+      "top_rated_seller": null,
+      "detailed_review_info": {
+        "item_id": "v1|317074014196|615533385496",
+        "seller_feedback_score": 163,
+        "seller_feedback_percentage": "95.5",
+        "seller_username": "kyccc33",
+        "top_rated_seller": null,
+        "authenticity_guarantee": null,
+        "authenticity_verification": null,
+        "return_policy": null,
+        "shipping_options": [
+          {
+            "shippingServiceCode": "Standard Delivery from outside UK",
+            "type": "Standard Shipping from outside",
+            "shippingCost": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-17T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-24T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          }
+        ],
+        "estimated_availabilities": [
+          {
+            "deliveryOptions": [
+              "SHIP_TO_HOME"
+            ],
+            "estimatedAvailabilityStatus": "IN_STOCK",
+            "estimatedAvailableQuantity": 5,
+            "estimatedSoldQuantity": 3,
+            "estimatedRemainingQuantity": 5
+          }
+        ],
+        "item_web_url": "https://www.ebay.co.uk/itm/317074014196?var=615533385496&amdata=enc%3AAQAKAAAAoFkggFvd1GGDu0w3yXCmi1d%2B5W%2FYtCVfnZSTmss5WH0Sv33JCSFWQyjShibMTZNvxApXVF1nfSCa7x9L%2BoBwko0Iz8SbsCLvEv9CcVt5YDfENc9PbXjEqQSLU8%2Fq%2FdsOxQi7nRVdl5Zd1m6jaIfrUQAI0G6lJ586EZ%2B5hd5IFWtx%2F4vOlyy8icXli1zfke%2F3GSYUhda5%2B5ccChJ7rplNZ0s%3D",
+        "product": {}
+      },
+      "scraped_quantity": "Request Error",
+      "scraped_sales": "Request Error",
+      "scraping_success": true,
+      "scraping_timestamp": "2025-07-30 21:43:47"
+    },
+    {
+      "item_id": "v1|326667627520|0",
+      "title": "Kids 3 in 1 Turtle Baby Gym Activity Floor Mat| Ball Pit & Toys Baby Play mat",
+      "subtitle": null,
+      "short_description": "Lovely animal hanging toys can be hung on the support arms, baby will discover the overhead toy when lying on the mat, which stimulates imagination and train grab ability. 1 Play mat with ocean balls.",
+      "item_href": "https://api.ebay.com/buy/browse/v1/item/v1%7C326667627520%7C0",
+      "item_web_url": "https://www.ebay.co.uk/itm/326667627520?_skw=kids+toy&hash=item4c0ee86c00:g:wGEAAeSwJR5oZOse&amdata=enc%3AAQAKAAAA4PeG5RIuIyokJHJy903%2F5UY7edX95aQMONWVm955ocbfwrA1KKLOWi62trDHfk1WGWtRlb9UCDKyNKvOnJtgunm9KkkNm4pxHUruhq6kC9JxFKtcDPJ4dWJyv%2FwahC%2Bg9IxVqe%2FOtgboJ1H3xHB5XcrbietRsUyUO%2Bam21MX6wpO9KCHysHR6NimRQsCotVfEoIPOR9bFdk%2BkY9SsRsCNnOYuJU7vlXnW%2BwgG1HJtxh44DzMO9s8hpVUli2%2BDSYcN%2BykRScqHklJIO4j3XosGmnpxapzwh1cnQlI7G5eNlQp",
+      "item_group_href": null,
+      "item_group_type": null,
+      "price": "16.99",
+      "currency": "GBP",
+      "additional_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/EJ8AAeSwrYdoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/f1AAAeSwJOxoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/hjMAAeSwNcJoZOsf/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/N4AAAeSwIkZoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/sWMAAeSwkXtoZOsd/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/aKMAAeSwP4hoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/V68AAeSwe65oZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/45MAAeSwW4loZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/3XUAAeSwjxhoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/w-EAAeSwjAxoZOse/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/a4YAAeSwLCpoZOsg/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/I68AAeSwMsNoZOsg/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/PLAAAeSwCtxoZOsf/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/ptsAAeSwCpFoZOsg/s-l225.jpg"
+        }
+      ],
+      "adult_only": false,
+      "age_group": null,
+      "authenticity_guarantee": null,
+      "authenticity_verification": null,
+      "available_coupons": false,
+      "bid_count": null,
+      "buying_options": [
+        "FIXED_PRICE"
+      ],
+      "categories": [
+        {
+          "categoryId": "131082",
+          "categoryName": "Playmats & Jigsaw Mats"
+        },
+        {
+          "categoryId": "2518",
+          "categoryName": "Other Educational Toys"
+        },
+        {
+          "categoryId": "220",
+          "categoryName": "Toys & Games"
+        },
+        {
+          "categoryId": "2984",
+          "categoryName": "Baby"
+        },
+        {
+          "categoryId": "11731",
+          "categoryName": "Educational Toys"
+        },
+        {
+          "categoryId": "19068",
+          "categoryName": "Toys & Activities"
+        }
+      ],
+      "category_id": null,
+      "category_id_path": null,
+      "category_path": null,
+      "condition": "New",
+      "condition_id": "1000",
+      "condition_description": null,
+      "current_bid_price": null,
+      "distance_from_pickup_location": null,
+      "energy_efficiency_class": null,
+      "epid": null,
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/wGEAAeSwJR5oZOse/s-l225.jpg"
+      },
+      "thumbnail_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/wGEAAeSwJR5oZOse/s-l1200.jpg"
+        }
+      ],
+      "item_location": {
+        "city": "LEICESTER",
+        "postalCode": "LE3***",
+        "country": "GB"
+      },
+      "pickup_options": [],
+      "marketing_price": null,
+      "qualified_programs": [],
+      "quantity_limit_per_buyer": null,
+      "seller": {
+        "username": "storm.trading",
+        "feedbackPercentage": "98.8",
+        "feedbackScore": 67533,
+        "sellerAccountType": "BUSINESS"
+      },
+      "seller_item_revision": null,
+      "shipping_options": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "GBP"
+          }
+        }
+      ],
+      "unit_price": null,
+      "unit_pricing_measure": null,
+      "watch_count": null,
+      "item_creation_date": "2025-07-02T08:17:37.000Z",
+      "item_end_date": null,
+      "listing_marketplace_id": "EBAY_GB",
+      "priority_listing": true,
+      "top_rated_buying_experience": false,
+      "tyre_label_image_url": null,
+      "legacy_item_id": "326667627520",
+      "lot_size": null,
+      "seller_feedback_score": 67533,
+      "seller_feedback_percentage": "98.8",
+      "top_rated_seller": null,
+      "detailed_review_info": {
+        "item_id": "v1|326667627520|0",
+        "seller_feedback_score": 67536,
+        "seller_feedback_percentage": "98.8",
+        "seller_username": "storm.trading",
+        "top_rated_seller": null,
+        "authenticity_guarantee": null,
+        "authenticity_verification": null,
+        "return_policy": null,
+        "shipping_options": [
+          {
+            "shippingServiceCode": "Evri Tracked",
+            "shippingCarrierCode": "Hermes",
+            "type": "Economy Delivery",
+            "shippingCost": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-16T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-17T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          },
+          {
+            "shippingServiceCode": "Other 24 Hour Courier",
+            "type": "Express Delivery",
+            "shippingCost": {
+              "value": "7.99",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-15T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-16T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          }
+        ],
+        "estimated_availabilities": [
+          {
+            "deliveryOptions": [
+              "SHIP_TO_HOME"
+            ],
+            "availabilityThresholdType": "MORE_THAN",
+            "availabilityThreshold": 10,
+            "estimatedAvailabilityStatus": "IN_STOCK",
+            "estimatedSoldQuantity": 17,
+            "estimatedRemainingQuantity": 43
+          }
+        ],
+        "item_web_url": "https://www.ebay.co.uk/itm/326667627520?amdata=enc%3AAQAKAAAAoFkggFvd1GGDu0w3yXCmi1ea12yQq0KgHTCcHDnYzWcXIIaxKO%2BYFnzPFivA09ywcgsBGn6CsVlc6pl63%2FLPnOTpHrEWKQ%2FY0BRdnLyA9I8mH1zRcPyZ1vuKhu1EurX5Gq0u1buJfJeVbGSPn8KA9rSgY%2FvYs%2FztTgGKdR1iT9viAKIzlS4N6aI7ELYtTlJsSx1pQA3Olybes2ImkRgGHIc%3D",
+        "product": {}
+      },
+      "scraped_quantity": "2 available",
+      "scraped_sales": "26 sold",
+      "scraping_success": true,
+      "scraping_timestamp": "2025-07-30 21:43:51"
+    },
+    {
+      "item_id": "v1|356018677100|625064488115",
+      "title": "Dinosaur LCD Writing Tablet Kids Toy Digital Drawing Board Kids Christmas Gift",
+      "subtitle": null,
+      "short_description": "Introducing the Dinosaur LCD Writing Tablet, a fun and interactive toy for kids of all ages. So why wait?.",
+      "item_href": "https://api.ebay.com/buy/browse/v1/item/v1%7C356018677100%7C625064488115",
+      "item_web_url": "https://www.ebay.co.uk/itm/356018677100?_skw=kids+toy&hash=item52e45de56c:g:3fwAAOSwUZBm9Uoz&amdata=enc%3AAQAKAAAA4PeG5RIuIyokJHJy903%2F5UYftWLChLLj4qEH9g9ecrO0diY%2BsuegG57DSpHMTuHQZoiZlMQ46caIlVo3WAASm%2BvFKvho8NAjnKiMKTP0ztaCtZ3OAMKJjgOV3ZWREk2JlNLP4rcOi43nAw7%2BvWqTWnFeTGOMD9y63nU1P8RHQeMdQPTvSV3y%2FtjBUxGGAsJvOnxJnd7iF7y%2F9m4aYmqgJdPYsH1%2FcgJZfO9a4HvDXLddjta1wN7x2dpU5reLGV7Hzw6sOG35l05BqpQrwSPOdv6S6o%2BzJHoahOJoV9cSazz4",
+      "item_group_href": "https://api.ebay.com/buy/browse/v1/item/get_items_by_item_group?item_group_id=356018677100",
+      "item_group_type": "SELLER_DEFINED_VARIATIONS",
+      "price": "6.95",
+      "currency": "GBP",
+      "additional_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/1hoAAOSwdnZm2ttc/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/X7gAAOSwN95m2ttc/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/DWEAAOSwhS5m2ttc/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/HowAAOSwQCZm2ttc/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/~HkAAOSwCfxm2ttd/s-l225.jpg"
+        },
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/w~wAAOSwHYJm-bh-/s-l225.jpg"
+        }
+      ],
+      "adult_only": false,
+      "age_group": null,
+      "authenticity_guarantee": null,
+      "authenticity_verification": null,
+      "available_coupons": false,
+      "bid_count": null,
+      "buying_options": [
+        "FIXED_PRICE"
+      ],
+      "categories": [
+        {
+          "categoryId": "80546",
+          "categoryName": "Creative Toys & Activities"
+        },
+        {
+          "categoryId": "220",
+          "categoryName": "Toys & Games"
+        }
+      ],
+      "category_id": null,
+      "category_id_path": null,
+      "category_path": null,
+      "condition": "New",
+      "condition_id": "1000",
+      "condition_description": null,
+      "current_bid_price": null,
+      "distance_from_pickup_location": null,
+      "energy_efficiency_class": null,
+      "epid": null,
+      "image": {
+        "imageUrl": "https://i.ebayimg.com/images/g/3fwAAOSwUZBm9Uoz/s-l225.jpg"
+      },
+      "thumbnail_images": [
+        {
+          "imageUrl": "https://i.ebayimg.com/images/g/3fwAAOSwUZBm9Uoz/s-l960.jpg"
+        }
+      ],
+      "item_location": {
+        "city": "DAGENHAM",
+        "postalCode": "RM8***",
+        "country": "GB"
+      },
+      "pickup_options": [],
+      "marketing_price": null,
+      "qualified_programs": [],
+      "quantity_limit_per_buyer": null,
+      "seller": {
+        "username": "themumnbaby",
+        "feedbackPercentage": "99.7",
+        "feedbackScore": 599,
+        "sellerAccountType": "BUSINESS"
+      },
+      "seller_item_revision": null,
+      "shipping_options": [
+        {
+          "shippingCostType": "FIXED",
+          "shippingCost": {
+            "value": "0.00",
+            "currency": "GBP"
+          }
+        }
+      ],
+      "unit_price": null,
+      "unit_pricing_measure": null,
+      "watch_count": null,
+      "item_creation_date": "2024-09-06T10:48:28.000Z",
+      "item_end_date": null,
+      "listing_marketplace_id": "EBAY_GB",
+      "priority_listing": true,
+      "top_rated_buying_experience": true,
+      "tyre_label_image_url": null,
+      "legacy_item_id": "356018677100",
+      "lot_size": null,
+      "seller_feedback_score": 599,
+      "seller_feedback_percentage": "99.7",
+      "top_rated_seller": null,
+      "detailed_review_info": {
+        "item_id": "v1|356018677100|625064488115",
+        "seller_feedback_score": 599,
+        "seller_feedback_percentage": "99.7",
+        "seller_username": "themumnbaby",
+        "top_rated_seller": null,
+        "authenticity_guarantee": null,
+        "authenticity_verification": null,
+        "return_policy": null,
+        "shipping_options": [
+          {
+            "shippingServiceCode": "Royal Mail Tracked 48",
+            "shippingCarrierCode": "Royal Mail",
+            "type": "Economy Delivery",
+            "shippingCost": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-16T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-17T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          },
+          {
+            "shippingServiceCode": "Royal Mail Tracked 24",
+            "shippingCarrierCode": "Royal Mail",
+            "type": "Standard Delivery",
+            "shippingCost": {
+              "value": "2.99",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-16T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-17T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          },
+          {
+            "shippingServiceCode": "Royal Mail Special Delivery (TM) 1:00 pm",
+            "shippingCarrierCode": "Royal Mail",
+            "type": "Express Delivery",
+            "shippingCost": {
+              "value": "8.99",
+              "currency": "GBP"
+            },
+            "quantityUsedForEstimate": 1,
+            "minEstimatedDeliveryDate": "2025-07-15T10:00:00.000Z",
+            "maxEstimatedDeliveryDate": "2025-07-15T10:00:00.000Z",
+            "additionalShippingCostPerUnit": {
+              "value": "0.00",
+              "currency": "GBP"
+            },
+            "shippingCostType": "FIXED"
+          }
+        ],
+        "estimated_availabilities": [
+          {
+            "deliveryOptions": [
+              "SHIP_TO_HOME"
+            ],
+            "availabilityThresholdType": "MORE_THAN",
+            "availabilityThreshold": 10,
+            "estimatedAvailabilityStatus": "IN_STOCK",
+            "estimatedSoldQuantity": 97,
+            "estimatedRemainingQuantity": 29
+          }
+        ],
+        "item_web_url": "https://www.ebay.co.uk/itm/356018677100?var=625064488115&amdata=enc%3AAQAKAAAAoFkggFvd1GGDu0w3yXCmi1ddCib%2BcXBQiJyc01u88nd5e3qLZBhkUY3wiqBqTpww7%2FMDftjRAciPUHD%2FbjDRkdF%2Fzkr%2BVTLqzVj0Itm665%2FU1QAD1wd8CXiaJ1tWzUkiaBk5Yr2m5EyHHH3S2YYR4pq8wbvAuVvRSd7wrxoKoPzgOD7O3roela%2F8Qd8YX3y8GKYMD6Kt%2BQPMNk5XkK9H%2FE0%3D",
+        "product": {}
+      },
+      "scraped_quantity": "More than 10 available",
+      "scraped_sales": "268 sold",
+      "scraping_success": true,
+      "scraping_timestamp": "2025-07-30 21:43:55"
+    }
+  ],
+  "refinements": {},
+  "warnings": []
+}

@@ -1,0 +1,8 @@
+python scraper.py -c curry.json
+python scraper.py -c curry.json  # Automatically resumes from checkpoint
+
+see progress
+python scraper.py --progress
+
+force restart
+python scraper.py --force-phase url_collection

@@ -1,0 +1,19 @@
+2025-07-30 21:43:39,383 - INFO - Found 3 items to enrich with scraped data
+2025-07-30 21:43:39,385 - INFO - Processing item 1/3
+2025-07-30 21:43:39,385 - INFO - Scraping: https://www.ebay.co.uk/itm/317074014196?_skw=kids+toy&hash=item49d3157ff4:g:kFoAAeSw-KRocKkd
+2025-07-30 21:43:40,824 - WARNING - Attempt 1 failed, retrying...
+2025-07-30 21:43:44,181 - WARNING - Attempt 2 failed, retrying...
+2025-07-30 21:43:47,155 - ERROR - Request error for https://www.ebay.co.uk/itm/317074014196?_skw=kids+toy&hash=item49d3157ff4:g:kFoAAeSw-KRocKkd: 404 Client Error: Not Found for url: https://www.ebay.co.uk/itm/317074014196?_skw=kids+toy&hash=item49d3157ff4:g:kFoAAeSw-KRocKkd
+2025-07-30 21:43:47,155 - INFO - ✓ Item 1 - Quantity: Request Error, Sales: Request Error
+2025-07-30 21:43:47,155 - INFO - Waiting 3.36 seconds before next request...
+2025-07-30 21:43:50,524 - INFO - Processing item 2/3
+2025-07-30 21:43:50,526 - INFO - Scraping: https://www.ebay.co.uk/itm/326667627520?_skw=kids+toy&hash=item4c0ee86c00:g:wGEAAeSwJR5oZOse&amdata=enc%3AAQAKAAAA4PeG5RIuIyokJHJy903%2F5UY7edX95aQMONWVm955ocbfwrA1KKLOWi62trDHfk1WGWtRlb9UCDKyNKvOnJtgunm9KkkNm4pxHUruhq6kC9JxFKtcDPJ4dWJyv%2FwahC%2Bg9IxVqe%2FOtgboJ1H3xHB5XcrbietRsUyUO%2Bam21MX6wpO9KCHysHR6NimRQsCotVfEoIPOR9bFdk%2BkY9SsRsCNnOYuJU7vlXnW%2BwgG1HJtxh44DzMO9s8hpVUli2%2BDSYcN%2BykRScqHklJIO4j3XosGmnpxapzwh1cnQlI7G5eNlQp
+2025-07-30 21:43:51,611 - INFO - Successfully scraped - Quantity: 2 available, Sales: 26 sold
+2025-07-30 21:43:51,611 - INFO - ✓ Item 2 - Quantity: 2 available, Sales: 26 sold
+2025-07-30 21:43:51,611 - INFO - Waiting 3.35 seconds before next request...
+2025-07-30 21:43:54,968 - INFO - Processing item 3/3
+2025-07-30 21:43:54,969 - INFO - Scraping: https://www.ebay.co.uk/itm/356018677100?_skw=kids+toy&hash=item52e45de56c:g:3fwAAOSwUZBm9Uoz&amdata=enc%3AAQAKAAAA4PeG5RIuIyokJHJy903%2F5UYftWLChLLj4qEH9g9ecrO0diY%2BsuegG57DSpHMTuHQZoiZlMQ46caIlVo3WAASm%2BvFKvho8NAjnKiMKTP0ztaCtZ3OAMKJjgOV3ZWREk2JlNLP4rcOi43nAw7%2BvWqTWnFeTGOMD9y63nU1P8RHQeMdQPTvSV3y%2FtjBUxGGAsJvOnxJnd7iF7y%2F9m4aYmqgJdPYsH1%2FcgJZfO9a4HvDXLddjta1wN7x2dpU5reLGV7Hzw6sOG35l05BqpQrwSPOdv6S6o%2BzJHoahOJoV9cSazz4
+2025-07-30 21:43:55,978 - INFO - Successfully scraped - Quantity: More than 10 available, Sales: 268 sold
+2025-07-30 21:43:55,978 - INFO - ✓ Item 3 - Quantity: More than 10 available, Sales: 268 sold
+2025-07-30 21:43:55,979 - INFO - Enriched JSON saved to: products_complete.json
+2025-07-30 21:44:06,299 - INFO - Comparison CSV saved to: products_complete_comparison.csv

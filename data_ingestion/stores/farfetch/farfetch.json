@@ -1,0 +1,32 @@
+{
+    "homepage_urls": [
+        "https://www.farfetch.com/uk/shopping/women/items.aspx",
+        "https://www.farfetch.com/uk/shopping/home/items.aspx",
+        "https://www.farfetch.com/uk/shopping/kids/items.aspx"
+    ],
+    "delay_between_requests": 3,
+  
+    "categories": {
+        "container_selector": "[data-component='NavBarListContainer']",
+        "item_selector": "[data-component='NavBarItemLink']",
+        "visit": true
+    },
+  
+    "product_list": {
+        "item_selector": "[data-testid='productCard']",
+        "link_selector": "[data-testid='product'] a"
+    },
+
+    "pagination": {
+        "type": "next_button",
+        "selector": "[data-component='PaginationNextActionButton']",
+        "scroll_delay": 2
+    },
+  
+    "product_details": {
+        "title": "[data-component='LinkGhostDark']",
+        "price": "[data-component='PriceOriginal']",
+        "final_price": "[data-component='PriceFinalLarge']",
+        "description": "[data-component='AccordionPanel']"
+    }
+}

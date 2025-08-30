@@ -1,0 +1,571 @@
+2025-07-19 15:12:39,969 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:12:39,969 - zalando_scraper - INFO - Scraper instance ID: 8279c642
+2025-07-19 15:12:39,970 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:12:42,078 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:12:42,078 - zalando_scraper - INFO - No existing data files found, starting fresh
+2025-07-19 15:12:42,079 - zalando_scraper - INFO - No checkpoint found, starting fresh
+2025-07-19 15:12:49,090 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:12:54,404 - zalando_scraper - INFO - Processing 568 remaining categories (skipped 0 completed)
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:12:54,405 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry' from current page
+2025-07-19 15:12:55,423 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:12:55,441 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:12:55,441 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:12:55,441 - zalando_scraper - INFO - Processing 1 remaining subcategories (skipped 0 completed)
+2025-07-19 15:12:55,441 - zalando_scraper - INFO - Processing main category: Laundry
+2025-07-19 15:13:00,526 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:13:00,527 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:13:00,527 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:13:01,549 - zalando_scraper - INFO - Found 0 product elements
+2025-07-19 15:13:17,042 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:13:17,043 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:13:17,044 - zalando_scraper - INFO - 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:13:17,044 - zalando_scraper - INFO - Processing subcategory: Washing machines
+2025-07-19 15:13:17,044 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:13:17,044 - zalando_scraper - INFO - ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:13:22,112 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:13:22,112 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:13:22,112 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:13:23,117 - zalando_scraper - INFO - Found 0 product elements
+2025-07-19 15:13:38,539 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:13:38,539 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Subcategory 'Washing machines' in 'Laundry' marked as completed
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Category 'Laundry' marked as completed
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Laundry
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - START PROCESSING CATEGORY: Washing machines
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:13:38,540 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Washing machines' from current page
+2025-07-19 15:13:39,559 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:13:39,559 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:13:39,559 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:13:39,560 - zalando_scraper - INFO - Processing main category: Washing machines
+2025-07-19 15:13:44,635 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:13:44,636 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:13:44,636 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:13:45,649 - zalando_scraper - INFO - Found 0 product elements
+2025-07-19 15:14:01,076 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:14:01,076 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - Category 'Washing machines' marked as completed
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Washing machines
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - START PROCESSING CATEGORY: Washer dryers
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washer-dryers
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:14:01,077 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:14:01,078 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Washer dryers' from current page
+2025-07-19 15:14:02,086 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:14:02,086 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:14:02,086 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:14:02,086 - zalando_scraper - INFO - Processing main category: Washer dryers
+2025-07-19 15:14:07,239 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washer-dryers
+2025-07-19 15:14:07,239 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:14:07,239 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:14:08,257 - zalando_scraper - INFO - Found 0 product elements
+2025-07-19 15:14:11,376 - zalando_scraper - INFO - 
+Received signal 2. Saving data and shutting down gracefully...
+2025-07-19 15:14:11,377 - zalando_scraper - INFO - No data to save.
+2025-07-19 15:14:11,382 - zalando_scraper - INFO - WebDriver closed successfully
+2025-07-19 15:14:11,385 - zalando_scraper - INFO - WebDriver closed successfully
+2025-07-19 15:16:26,661 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:16:26,661 - zalando_scraper - INFO - Scraper instance ID: ef92aac2
+2025-07-19 15:16:26,662 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:16:28,791 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:16:28,791 - zalando_scraper - INFO - No existing data files found, starting fresh
+2025-07-19 15:16:28,792 - zalando_scraper - INFO - Loaded checkpoint: 2 completed categories, 0 scraped products
+2025-07-19 15:16:28,792 - zalando_scraper - INFO - Will resume from category: Washer dryers
+2025-07-19 15:16:28,792 - zalando_scraper - INFO - Will resume from page: 2
+2025-07-19 15:16:35,919 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - Skipping completed category: Laundry
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - Skipping completed category: Washing machines
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - Processing 566 remaining categories (skipped 2 completed)
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - START PROCESSING CATEGORY: Washer dryers
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washer-dryers
+2025-07-19 15:16:41,740 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:16:41,741 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:16:41,741 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:16:41,742 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:16:41,742 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Washer dryers' from current page
+2025-07-19 15:16:42,761 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:16:42,800 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:16:42,800 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:16:42,800 - zalando_scraper - INFO - Processing 1 remaining subcategories (skipped 0 completed)
+2025-07-19 15:16:42,800 - zalando_scraper - INFO - Processing main category: Washer dryers
+2025-07-19 15:16:48,049 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washer-dryers
+2025-07-19 15:16:48,049 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:16:48,049 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:17:04,493 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:17:04,493 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:17:04,494 - zalando_scraper - INFO - 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:17:04,494 - zalando_scraper - INFO - Processing subcategory: Washing machines
+2025-07-19 15:17:04,494 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:17:04,494 - zalando_scraper - INFO - ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:17:09,568 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:17:09,569 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:17:09,569 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:17:25,972 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:17:25,974 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - Subcategory 'Washing machines' in 'Washer dryers' marked as completed
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - Category 'Washer dryers' marked as completed
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Washer dryers
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - START PROCESSING CATEGORY: Tumble dryers
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/tumble-dryers
+2025-07-19 15:17:25,975 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:17:25,976 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:17:25,976 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:17:25,976 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:17:25,976 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Tumble dryers' from current page
+2025-07-19 15:17:26,991 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:17:26,991 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:17:26,991 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:17:26,991 - zalando_scraper - INFO - Processing main category: Tumble dryers
+2025-07-19 15:17:32,044 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/tumble-dryers
+2025-07-19 15:17:32,044 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:17:32,045 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:17:48,506 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:17:48,508 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:17:48,509 - zalando_scraper - INFO - Category 'Tumble dryers' marked as completed
+2025-07-19 15:17:48,509 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:17:48,509 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Tumble dryers
+2025-07-19 15:17:48,509 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry accessories
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/laundry-accessories
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:17:48,510 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry accessories' from current page
+2025-07-19 15:17:49,525 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:17:49,525 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:17:49,525 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:17:49,525 - zalando_scraper - INFO - Processing main category: Laundry accessories
+2025-07-19 15:17:54,591 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/laundry-accessories
+2025-07-19 15:17:54,591 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:17:54,591 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:18:11,054 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:18:11,056 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - Category 'Laundry accessories' marked as completed
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Laundry accessories
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - START PROCESSING CATEGORY: Refrigeration
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/refrigeration
+2025-07-19 15:18:11,057 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:18:11,058 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:18:11,058 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:18:11,058 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:18:11,058 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Refrigeration' from current page
+2025-07-19 15:18:12,075 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:18:12,075 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:18:12,075 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:18:12,075 - zalando_scraper - INFO - Processing main category: Refrigeration
+2025-07-19 15:18:17,126 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/refrigeration
+2025-07-19 15:18:17,126 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:18:17,126 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:18:33,617 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:18:33,619 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Category 'Refrigeration' marked as completed
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Refrigeration
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - START PROCESSING CATEGORY: Fridge freezers
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/refrigeration/fridge-freezers
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:18:33,620 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Fridge freezers' from current page
+2025-07-19 15:18:34,634 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:18:34,635 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:18:34,635 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:18:34,635 - zalando_scraper - INFO - Processing main category: Fridge freezers
+2025-07-19 15:18:39,702 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/refrigeration/fridge-freezers
+2025-07-19 15:18:39,702 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:18:39,702 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:18:56,156 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:18:56,158 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Category 'Fridge freezers' marked as completed
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Fridge freezers
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - START PROCESSING CATEGORY: American style fridge freezers
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/refrigeration/fridge-freezers/american-style-fridge-freezers
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:18:56,159 - zalando_scraper - INFO - Attempting to scrape subcategories for 'American style fridge freezers' from current page
+2025-07-19 15:18:57,174 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:18:57,174 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:18:57,174 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:18:57,174 - zalando_scraper - INFO - Processing main category: American style fridge freezers
+2025-07-19 15:19:02,240 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/refrigeration/fridge-freezers/american-style-fridge-freezers
+2025-07-19 15:19:02,240 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:19:02,240 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:19:18,663 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:19:18,664 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - Category 'American style fridge freezers' marked as completed
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: American style fridge freezers
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - START PROCESSING CATEGORY: Slim American-style fridge freezers
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/refrigeration/fridge-freezers/slim-american-style-fridge-freezers
+2025-07-19 15:19:18,665 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:19:18,666 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:19:18,666 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:19:18,666 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:19:18,666 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Slim American-style fridge freezers' from current page
+2025-07-19 15:19:19,676 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:19:19,676 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:19:19,676 - zalando_scraper - INFO - Processing 0 remaining subcategories (skipped 0 completed)
+2025-07-19 15:19:19,676 - zalando_scraper - INFO - Processing main category: Slim American-style fridge freezers
+2025-07-19 15:19:23,951 - zalando_scraper - INFO - 
+Received signal 2. Saving data and shutting down gracefully...
+2025-07-19 15:19:23,951 - zalando_scraper - INFO - No data to save.
+2025-07-19 15:19:23,957 - zalando_scraper - INFO - WebDriver closed successfully
+2025-07-19 15:19:23,967 - zalando_scraper - INFO - WebDriver closed successfully
+2025-07-19 15:21:17,578 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:21:17,578 - zalando_scraper - INFO - Scraper instance ID: 9771389c
+2025-07-19 15:21:17,579 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:21:20,354 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:21:20,354 - zalando_scraper - INFO - No existing data files found, starting fresh
+2025-07-19 15:21:20,355 - zalando_scraper - INFO - Loaded checkpoint: 8 completed categories, 0 scraped products
+2025-07-19 15:21:20,355 - zalando_scraper - INFO - Will resume from category: Slim American-style fridge freezers
+2025-07-19 15:21:28,522 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Laundry
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Washing machines
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Washer dryers
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Tumble dryers
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Laundry accessories
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Refrigeration
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: Fridge freezers
+2025-07-19 15:21:34,171 - zalando_scraper - INFO - Skipping completed category: American style fridge freezers
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - Processing 560 remaining categories (skipped 8 completed)
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - START PROCESSING CATEGORY: Slim American-style fridge freezers
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/refrigeration/fridge-freezers/slim-american-style-fridge-freezers
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:21:34,172 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:21:34,173 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Slim American-style fridge freezers' from current page
+2025-07-19 15:21:35,191 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:21:35,207 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:21:35,207 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:21:35,207 - zalando_scraper - INFO - Processing 1 remaining subcategories (skipped 0 completed)
+2025-07-19 15:21:35,207 - zalando_scraper - INFO - Processing main category: Slim American-style fridge freezers
+2025-07-19 15:21:40,306 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/refrigeration/fridge-freezers/slim-american-style-fridge-freezers
+2025-07-19 15:21:40,306 - zalando_scraper - INFO - Starting from page 1
+2025-07-19 15:21:40,306 - zalando_scraper - INFO - Processing page 1
+2025-07-19 15:21:52,174 - zalando_scraper - ERROR - Scraping failed: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=138.0.7204.158); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+0   chromedriver                        0x0000000104ec355c cxxbridge1$str$ptr + 2731064
+1   chromedriver                        0x0000000104ebb454 cxxbridge1$str$ptr + 2698032
+2   chromedriver                        0x0000000104a0a3f8 cxxbridge1$string$len + 90664
+3   chromedriver                        0x00000001049f3dc8 chromedriver + 196040
+4   chromedriver                        0x0000000104a16f14 cxxbridge1$string$len + 142660
+5   chromedriver                        0x0000000104a799bc cxxbridge1$string$len + 546796
+6   chromedriver                        0x0000000104a92638 cxxbridge1$string$len + 648296
+7   chromedriver                        0x0000000104a45a0c cxxbridge1$string$len + 333884
+8   chromedriver                        0x0000000104e865e0 cxxbridge1$str$ptr + 2481340
+9   chromedriver                        0x0000000104e89848 cxxbridge1$str$ptr + 2494244
+10  chromedriver                        0x0000000104e67234 cxxbridge1$str$ptr + 2353424
+11  chromedriver                        0x0000000104e8a104 cxxbridge1$str$ptr + 2496480
+12  chromedriver                        0x0000000104e582e4 cxxbridge1$str$ptr + 2292160
+13  chromedriver                        0x0000000104ea9ff8 cxxbridge1$str$ptr + 2627284
+14  chromedriver                        0x0000000104eaa184 cxxbridge1$str$ptr + 2627680
+15  chromedriver                        0x0000000104ebb090 cxxbridge1$str$ptr + 2697068
+16  libsystem_pthread.dylib             0x000000019eeb2c0c _pthread_start + 136
+17  libsystem_pthread.dylib             0x000000019eeadb80 thread_start + 8
+
+2025-07-19 15:21:52,213 - zalando_scraper - INFO - WebDriver closed successfully
+2025-07-19 15:21:52,214 - zalando_scraper - WARNING - No data to save
+2025-07-19 15:21:52,214 - zalando_scraper - WARNING - No data to save
+2025-07-19 15:35:55,985 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:35:55,985 - zalando_scraper - INFO - Setting up proxy configuration: geo.iproyal.com:12321
+2025-07-19 15:35:55,985 - zalando_scraper - INFO - Proxy extension created at /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:35:55,985 - zalando_scraper - INFO - Proxy extension loaded: /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:35:55,987 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:35:58,566 - zalando_scraper - INFO - Testing proxy connection...
+2025-07-19 15:36:01,977 - zalando_scraper - INFO - Current IP response: {
+  "origin": "197.153.91.82"
+}
+2025-07-19 15:36:01,977 - zalando_scraper - INFO - Current IP address: 197.153.91.82
+2025-07-19 15:36:01,977 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:36:07,589 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:36:12,745 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry' from current page
+2025-07-19 15:36:13,769 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:36:13,794 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:36:13,794 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:36:13,794 - zalando_scraper - INFO - Processing main category: Laundry
+2025-07-19 15:36:19,117 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:36:35,642 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:36:35,643 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:36:35,643 - zalando_scraper - INFO - 
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:36:35,643 - zalando_scraper - INFO - Processing subcategory: Washing machines
+2025-07-19 15:36:35,644 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:36:35,644 - zalando_scraper - INFO - ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2025-07-19 15:36:41,481 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:36:57,996 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Laundry
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - START PROCESSING CATEGORY: Washing machines
+2025-07-19 15:36:57,997 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:36:57,998 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:36:57,998 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:36:57,998 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:36:57,998 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:36:57,998 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Washing machines' from current page
+2025-07-19 15:36:59,009 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:36:59,009 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:36:59,009 - zalando_scraper - INFO - Processing main category: Washing machines
+2025-07-19 15:37:04,388 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry/washing-machines
+2025-07-19 15:37:20,883 - zalando_scraper - WARNING - Timeout waiting for: .pagination-arrrow-next a.page-link
+2025-07-19 15:37:20,885 - zalando_scraper - INFO - Found 0 products from 1 pages
+2025-07-19 15:37:20,885 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:37:20,885 - zalando_scraper - INFO - FINISHED PROCESSING CATEGORY: Washing machines
+2025-07-19 15:37:20,885 - zalando_scraper - INFO - Total products so far: 0
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - ==================================================
+
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - START PROCESSING CATEGORY: Washer dryers
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry/washer-dryers
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:37:20,886 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Washer dryers' from current page
+2025-07-19 15:37:21,900 - zalando_scraper - INFO - Found 0 potential subcategory elements
+2025-07-19 15:37:21,900 - zalando_scraper - INFO - Found 0 subcategories. Skip main category: False
+2025-07-19 15:37:21,900 - zalando_scraper - INFO - Processing main category: Washer dryers
+2025-07-19 15:37:24,018 - zalando_scraper - INFO - Cleaned up proxy extension
+2025-07-19 15:37:39,159 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:37:39,159 - zalando_scraper - INFO - Setting up proxy configuration: geo.iproyal.com:12321
+2025-07-19 15:37:39,159 - zalando_scraper - INFO - Proxy extension created at /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:37:39,159 - zalando_scraper - INFO - Proxy extension loaded: /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:37:39,161 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:37:41,916 - zalando_scraper - INFO - Testing proxy connection...
+2025-07-19 15:37:45,708 - zalando_scraper - INFO - Current IP response: {
+  "origin": "197.153.91.82"
+}
+2025-07-19 15:37:45,708 - zalando_scraper - INFO - Current IP address: 197.153.91.82
+2025-07-19 15:37:45,709 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:37:53,135 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:37:59,700 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:37:59,700 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry
+2025-07-19 15:37:59,700 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:37:59,700 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:37:59,701 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:37:59,701 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:37:59,701 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:37:59,701 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry' from current page
+2025-07-19 15:38:00,711 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:38:00,731 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:38:00,731 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:38:00,731 - zalando_scraper - INFO - Processing main category: Laundry
+2025-07-19 15:38:04,273 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:38:05,280 - zalando_scraper - ERROR - Element search failed: [itemid='#product'] - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.158)
+Stacktrace:
+0   chromedriver                        0x000000010517b55c cxxbridge1$str$ptr + 2731064
+1   chromedriver                        0x0000000105173454 cxxbridge1$str$ptr + 2698032
+2   chromedriver                        0x0000000104cc23f8 cxxbridge1$string$len + 90664
+3   chromedriver                        0x0000000104c9c140 chromedriver + 131392
+4   chromedriver                        0x0000000104d317f0 cxxbridge1$string$len + 546336
+5   chromedriver                        0x0000000104d4a638 cxxbridge1$string$len + 648296
+6   chromedriver                        0x0000000104cfda0c cxxbridge1$string$len + 333884
+7   chromedriver                        0x000000010513e5e0 cxxbridge1$str$ptr + 2481340
+8   chromedriver                        0x0000000105141848 cxxbridge1$str$ptr + 2494244
+9   chromedriver                        0x000000010511f234 cxxbridge1$str$ptr + 2353424
+10  chromedriver                        0x0000000105142104 cxxbridge1$str$ptr + 2496480
+11  chromedriver                        0x00000001051102e4 cxxbridge1$str$ptr + 2292160
+12  chromedriver                        0x0000000105161ff8 cxxbridge1$str$ptr + 2627284
+13  chromedriver                        0x0000000105162184 cxxbridge1$str$ptr + 2627680
+14  chromedriver                        0x0000000105173090 cxxbridge1$str$ptr + 2697068
+15  libsystem_pthread.dylib             0x000000019eeb2c0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019eeadb80 thread_start + 8
+
+2025-07-19 15:38:05,283 - zalando_scraper - ERROR - Scraping failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.158)
+Stacktrace:
+0   chromedriver                        0x000000010517b55c cxxbridge1$str$ptr + 2731064
+1   chromedriver                        0x0000000105173454 cxxbridge1$str$ptr + 2698032
+2   chromedriver                        0x0000000104cc23f8 cxxbridge1$string$len + 90664
+3   chromedriver                        0x0000000104c9c140 chromedriver + 131392
+4   chromedriver                        0x0000000104d317f0 cxxbridge1$string$len + 546336
+5   chromedriver                        0x0000000104d4a638 cxxbridge1$string$len + 648296
+6   chromedriver                        0x0000000104cfda0c cxxbridge1$string$len + 333884
+7   chromedriver                        0x000000010513e5e0 cxxbridge1$str$ptr + 2481340
+8   chromedriver                        0x0000000105141848 cxxbridge1$str$ptr + 2494244
+9   chromedriver                        0x000000010511f234 cxxbridge1$str$ptr + 2353424
+10  chromedriver                        0x0000000105142104 cxxbridge1$str$ptr + 2496480
+11  chromedriver                        0x00000001051102e4 cxxbridge1$str$ptr + 2292160
+12  chromedriver                        0x0000000105161ff8 cxxbridge1$str$ptr + 2627284
+13  chromedriver                        0x0000000105162184 cxxbridge1$str$ptr + 2627680
+14  chromedriver                        0x0000000105173090 cxxbridge1$str$ptr + 2697068
+15  libsystem_pthread.dylib             0x000000019eeb2c0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019eeadb80 thread_start + 8
+
+2025-07-19 15:38:29,404 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:38:29,404 - zalando_scraper - INFO - Setting up proxy configuration: geo.iproyal.com:12321
+2025-07-19 15:38:29,405 - zalando_scraper - INFO - Proxy extension created at /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:38:29,405 - zalando_scraper - INFO - Proxy extension loaded: /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:38:29,406 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-07-19 15:38:32,001 - zalando_scraper - INFO - Testing proxy connection...
+2025-07-19 15:38:35,364 - zalando_scraper - INFO - Current IP response: {
+  "origin": "197.153.91.82"
+}
+2025-07-19 15:38:35,364 - zalando_scraper - INFO - Current IP address: 197.153.91.82
+2025-07-19 15:38:35,364 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-07-19 15:38:41,573 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-07-19 15:38:46,752 - zalando_scraper - INFO - 
+==================================================
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - ==================================================
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-07-19 15:38:46,753 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry' from current page
+2025-07-19 15:38:47,776 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-07-19 15:38:47,799 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-07-19 15:38:47,800 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-07-19 15:38:47,800 - zalando_scraper - INFO - Processing main category: Laundry
+2025-07-19 15:38:53,477 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry
+2025-07-19 15:38:54,485 - zalando_scraper - ERROR - Element search failed: [itemid='#product'] - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.158)
+Stacktrace:
+0   chromedriver                        0x000000010281755c cxxbridge1$str$ptr + 2731064
+1   chromedriver                        0x000000010280f454 cxxbridge1$str$ptr + 2698032
+2   chromedriver                        0x000000010235e3f8 cxxbridge1$string$len + 90664
+3   chromedriver                        0x0000000102338140 chromedriver + 131392
+4   chromedriver                        0x00000001023cd7f0 cxxbridge1$string$len + 546336
+5   chromedriver                        0x00000001023e6638 cxxbridge1$string$len + 648296
+6   chromedriver                        0x0000000102399a0c cxxbridge1$string$len + 333884
+7   chromedriver                        0x00000001027da5e0 cxxbridge1$str$ptr + 2481340
+8   chromedriver                        0x00000001027dd848 cxxbridge1$str$ptr + 2494244
+9   chromedriver                        0x00000001027bb234 cxxbridge1$str$ptr + 2353424
+10  chromedriver                        0x00000001027de104 cxxbridge1$str$ptr + 2496480
+11  chromedriver                        0x00000001027ac2e4 cxxbridge1$str$ptr + 2292160
+12  chromedriver                        0x00000001027fdff8 cxxbridge1$str$ptr + 2627284
+13  chromedriver                        0x00000001027fe184 cxxbridge1$str$ptr + 2627680
+14  chromedriver                        0x000000010280f090 cxxbridge1$str$ptr + 2697068
+15  libsystem_pthread.dylib             0x000000019eeb2c0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019eeadb80 thread_start + 8
+
+2025-07-19 15:38:54,488 - zalando_scraper - ERROR - Scraping failed: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=138.0.7204.158)
+Stacktrace:
+0   chromedriver                        0x000000010281755c cxxbridge1$str$ptr + 2731064
+1   chromedriver                        0x000000010280f454 cxxbridge1$str$ptr + 2698032
+2   chromedriver                        0x000000010235e3f8 cxxbridge1$string$len + 90664
+3   chromedriver                        0x0000000102338140 chromedriver + 131392
+4   chromedriver                        0x00000001023cd7f0 cxxbridge1$string$len + 546336
+5   chromedriver                        0x00000001023e6638 cxxbridge1$string$len + 648296
+6   chromedriver                        0x0000000102399a0c cxxbridge1$string$len + 333884
+7   chromedriver                        0x00000001027da5e0 cxxbridge1$str$ptr + 2481340
+8   chromedriver                        0x00000001027dd848 cxxbridge1$str$ptr + 2494244
+9   chromedriver                        0x00000001027bb234 cxxbridge1$str$ptr + 2353424
+10  chromedriver                        0x00000001027de104 cxxbridge1$str$ptr + 2496480
+11  chromedriver                        0x00000001027ac2e4 cxxbridge1$str$ptr + 2292160
+12  chromedriver                        0x00000001027fdff8 cxxbridge1$str$ptr + 2627284
+13  chromedriver                        0x00000001027fe184 cxxbridge1$str$ptr + 2627680
+14  chromedriver                        0x000000010280f090 cxxbridge1$str$ptr + 2697068
+15  libsystem_pthread.dylib             0x000000019eeb2c0c _pthread_start + 136
+16  libsystem_pthread.dylib             0x000000019eeadb80 thread_start + 8
+
+2025-07-19 15:38:54,580 - zalando_scraper - INFO - Cleaned up proxy extension
+2025-07-19 15:38:54,580 - zalando_scraper - WARNING - No data to save
+2025-07-19 15:38:54,580 - zalando_scraper - WARNING - No data to save
+2025-07-19 15:55:41,954 - zalando_scraper - INFO - Config loaded from curry.json
+2025-07-19 15:55:41,954 - zalando_scraper - INFO - Setting up proxy configuration: geo.iproyal.com:12321
+2025-07-19 15:55:41,955 - zalando_scraper - INFO - Proxy extension created at /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:55:41,955 - zalando_scraper - INFO - Proxy extension loaded: /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
+2025-07-19 15:55:41,956 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations

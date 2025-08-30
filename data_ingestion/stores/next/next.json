@@ -1,0 +1,54 @@
+{
+    "homepage_url": "https://www.next.co.uk/site-map",
+    "delay_between_requests": 3,
+  
+    "categories": {
+      "container_selector": ".sitemap__LinksContainer div.sitemap__section:nth-of-type(1)",
+      "item_selector": "div.sitemap__section:nth-of-type(1) div:nth-of-type(1) a",
+      "visit": false
+    },
+    
+    "subcategories": {
+      "enabled": true,
+      "container_selector": "div.sitemap__section:nth-of-type(1) ul.sitemap__links:nth-of-type(1)",
+      "item_selector": "div.sitemap__section:nth-of-type(1) ul.sitemap__links:nth-of-type(1) li:nth-of-type(1) a",
+      "skip_main_category": false
+    },
+  
+    "product_list": {
+      "item_selector": ".MuiGrid-item[data-testid='plp-product-grid-item']",
+      "link_selector": "a[data-testid^='product_summary_tile'][data-testid$='_link']"
+    },
+
+    "pagination": {
+      "type": "infinite_scroll",
+      "scroll_pause_time": 4,
+      "max_scroll_attempts": 3,
+      "max_no_content_attempts": 3
+    },
+  
+    "product_details": {
+      "title": "[data-testid='product-title']",
+      "price": "[data-testid='product-now-price'] span",
+      "final_price": "[data-testid='product_price_currentFrom']",
+      "description": "[data-testid='item-description']",
+      "rating": "h3.MuiTypography-subtitle1"
+    },
+  
+    "reviews": {
+        "container_selector": ".MuiGrid-root.pdp-css-148i0gf, div.pdp-css-148i0gf",
+        "max_reviews": 100,
+        "review_item_selector": ".MuiGrid-container.pdp-css-2cbsip",
+        "pop_up": "[data-testid='reviews-summary-badge']",
+        "pagination": {
+          "type": "load_more_button",
+          "selector": "button[data-testid='reviews-load-more']",
+          "scroll_delay": 1.5
+        },
+        "fields": {
+          "date": "p.MuiTypography-body1.pdp-css-1w3s8sy",
+          "text": "p.MuiTypography-body1.pdp-css-id54bq",
+          "author": "span.MuiTypography-body4.pdp-css-1a1lp0h"
+        }
+    }
+}

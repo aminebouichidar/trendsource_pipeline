@@ -1,0 +1,30 @@
+# Step 1: Collect URLs only (recommended)
+python scraper.py -c made.json --urls-only
+
+# Step 2: Check progress and max page reached
+python scraper.py -c made.json --progress
+
+# Step 3: If it stopped early, force continue
+python3 main.py -c made.json --urls-only --force-continue-scroll
+
+# Step 4: Scrape product details
+python3 main.py -c made.json --details-only
+
+
+
+
+
+# Full scraping (both phases)
+python scraper.py -c zalando.json
+
+# Only collect URLs
+python scraper.py -c zalando.json --urls-only
+
+# Resume scraping with existing URLs
+python3 main.py -c zalando.json
+
+# Limit to 100 products total
+python scraper.py -c zalando.json -n 100
+
+# Limit to 2 categories per base URL
+python scraper.py -c zalando.json -m 2

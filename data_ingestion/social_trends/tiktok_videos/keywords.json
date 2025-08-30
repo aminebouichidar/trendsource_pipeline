@@ -1,0 +1,17 @@
+{
+    "tiktok": {
+        "keywords": [
+            "trending",
+            "viral",
+            "dance",
+            "challenge",
+            "comedy",
+            "fashion",
+            "food",
+            "pets",
+            "life hacks",
+            "tutorials"
+        ],
+        "description": "This file contains a list of trending keywords related to TikTok videos. These keywords are commonly used in popular TikTok content and can help in identifying current trends on the platform."
+    }
+}

@@ -1,0 +1,59 @@
+{
+    "homepage_url": "https://www.currys.co.uk/sitemap",
+    "delay_between_requests": 3,
+  
+    "categories": {
+      "container_selector": "div#maincontent",
+      "item_selector": "div#maincontent ul li a",
+      "visit": false
+    },
+    
+    "subcategories": {
+    "enabled": true,
+    "container_selector": "#maincontent > ul:nth-of-type(1) > li:nth-of-type(1)",
+    "item_selector": "#maincontent > ul:nth-of-type(1) li:nth-of-type(1) li:nth-of-type(1)",
+    "skip_main_category": false
+  },
+  
+    "product_list": {
+    "item_selector": "[itemid='#product']",
+    "link_selector": ".desktop-only a.link"
+  },
+
+  "pagination": {
+    "type": "next_button",
+    "selector": ".pagination-arrrow-next a.page-link",
+    "scroll_delay": 2
+  },
+  
+    "product_details": {
+      "title": ".product-name",
+      "price": ".price-date.pt-1.text-left ",
+      "final_price": ".inner-price.d-flex.recentlyviewed-pricing.sales.value",
+      "details": ".show div.card-body",
+      "rating": "div:shadow-root .ac_ec div.ba_ls"
+    },
+  
+   
+    
+    "reviews": {
+      "container_selector": ".r_c.bc_no",
+      "max_reviews": 100,
+      "review_item_selector": ".ap_c .ap_by",
+      "pop_up": ".ac_cx", 
+      "pagination": {
+        "type": "load_more_button",
+        "selector": ".v_a.bc_lx.bc_mw.bc_ml .v_gx.bc_mb button.v_gy, .v_a.bc_lx.bc_mw.bc_ml .v_gx.bc_mb button.v_hc",
+        "scroll_delay": 1.5
+      },
+      "fields": {
+        "rating": ".ap_ic .ap_jh .ba_ls",
+        "date": ".ap_ir .ap_is",
+        "text": ".ap_hk .bb_ja .ay_ln",
+        "author": ".ap_ih .ap_ii"
+      }
+      
+    
+    }
+      
+  }

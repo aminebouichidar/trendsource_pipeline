@@ -1,0 +1,772 @@
+[
+    {
+        "keyword": "trending",
+        "trend": "#trending",
+        "count": "1.2B publications",
+        "scraped_at": "2025-07-12 21:37:46"
+    },
+    {
+        "keyword": "viral",
+        "trend": "#viral",
+        "count": "2.9B publications",
+        "scraped_at": "2025-07-12 21:37:58"
+    },
+    {
+        "keyword": "dance",
+        "trend": "#dance",
+        "count": "131.2M publications",
+        "scraped_at": "2025-07-12 21:38:05"
+    },
+    {
+        "keyword": "challenge",
+        "trend": "#challenge",
+        "count": "56.6M publications",
+        "scraped_at": "2025-07-12 21:38:15"
+    },
+    {
+        "keyword": "comedy",
+        "trend": "#Comedy",
+        "count": "920.6M publications",
+        "scraped_at": "2025-07-12 21:38:24"
+    },
+    {
+        "keyword": "fashion",
+        "trend": "#fashion",
+        "count": "90.6M publications",
+        "scraped_at": "2025-07-12 21:38:32"
+    },
+    {
+        "keyword": "food",
+        "trend": "#food",
+        "count": "52.1M publications",
+        "scraped_at": "2025-07-12 21:38:43"
+    },
+    {
+        "keyword": "pets",
+        "trend": "#pets",
+        "count": "15M publications",
+        "scraped_at": "2025-07-12 21:38:52"
+    },
+    {
+        "keyword": "life hacks",
+        "trend": "#lifehacks",
+        "count": "4.5M publications",
+        "scraped_at": "2025-07-12 21:39:01"
+    },
+    {
+        "keyword": "tutorials",
+        "trend": "#tutorials",
+        "count": "1.6M publications",
+        "scraped_at": "2025-07-12 21:39:13"
+    },
+    {
+        "keyword": "trending",
+        "extraction_time": "2025-07-12 22:16:02",
+        "data": {
+            "challenge": {
+                "id": "20105",
+                "title": "trending",
+                "desc": "Discover the top viral trends, sounds and effects of the week! 🔥",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 10125100000000
+            },
+            "statsV2": {
+                "videoCount": "1230945966",
+                "viewCount": "10125081575828"
+            },
+            "shareMeta": {
+                "desc": "10125100.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #trending",
+                "title": "#trending sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "Discover the top viral trends, sounds and effects of the week! 🔥",
+                    "id": "20105",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/f752929e77dfeacc86efb0dac0d6e39e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/f752929e77dfeacc86efb0dac0d6e39e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/f752929e77dfeacc86efb0dac0d6e39e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 10125100000000
+                    },
+                    "title": "trending"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 10125100000000
+                },
+                "statsV2": {
+                    "videoCount": "1230945966",
+                    "viewCount": "10125081575828"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "2025071304160510B8C213F1C404C255AE",
+                "now": 1752351365000
+            },
+            "log_pb": {
+                "impr_id": "2025071304160510B8C213F1C404C255AE"
+            },
+            "shareMeta": {
+                "desc": "10125100.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #trending",
+                "title": "#trending sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "viral",
+        "extraction_time": "2025-07-12 22:16:10",
+        "data": {
+            "challenge": {
+                "id": "20884",
+                "title": "viral",
+                "desc": "¡descubre las canciones en tendencia! 🔥➡️ https://bit.ly/TendenciasTikTok_LATAM",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 36904400000000
+            },
+            "statsV2": {
+                "videoCount": "2852435694",
+                "viewCount": "36904387887054"
+            },
+            "shareMeta": {
+                "desc": "36904400.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #viral",
+                "title": "#viral sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/8e4d8102460a60717c89acc2d6367a16.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "desc": "¡descubre las canciones en tendencia! 🔥➡️ https://bit.ly/TendenciasTikTok_LATAM",
+                    "id": "20884",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/4321dd2ed3acc737461c4254f0c55add.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 36904400000000
+                    },
+                    "title": "viral"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 36904400000000
+                },
+                "statsV2": {
+                    "videoCount": "2852435694",
+                    "viewCount": "36904387887054"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "20250713041612231F1C81D4AECCBFFA41",
+                "now": 1752351372000
+            },
+            "log_pb": {
+                "impr_id": "20250713041612231F1C81D4AECCBFFA41"
+            },
+            "shareMeta": {
+                "desc": "36904400.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #viral",
+                "title": "#viral sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "dance",
+        "extraction_time": "2025-07-12 22:16:19",
+        "data": {
+            "challenge": {
+                "id": "5054",
+                "title": "dance",
+                "desc": "",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 1329000000000
+            },
+            "statsV2": {
+                "videoCount": "131155832",
+                "viewCount": "1329044780923"
+            },
+            "shareMeta": {
+                "desc": "1329000.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #dance",
+                "title": "#dance sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "",
+                    "id": "5054",
+                    "isCommerce": false,
+                    "profileLarger": "",
+                    "profileMedium": "",
+                    "profileThumb": "",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 1329000000000
+                    },
+                    "title": "dance"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 1329000000000
+                },
+                "statsV2": {
+                    "videoCount": "131155832",
+                    "viewCount": "1329044780923"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "202507130416226D470C0C2F183CCA2FB3",
+                "now": 1752351382000
+            },
+            "log_pb": {
+                "impr_id": "202507130416226D470C0C2F183CCA2FB3"
+            },
+            "shareMeta": {
+                "desc": "1329000.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #dance",
+                "title": "#dance sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "challenge",
+        "extraction_time": "2025-07-12 22:16:27",
+        "data": {
+            "challenge": {
+                "id": "19011",
+                "title": "challenge",
+                "desc": "",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 698800000000
+            },
+            "statsV2": {
+                "videoCount": "56600021",
+                "viewCount": "698751619383"
+            },
+            "shareMeta": {
+                "desc": "698800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #challenge",
+                "title": "#challenge sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "",
+                    "id": "19011",
+                    "isCommerce": false,
+                    "profileLarger": "",
+                    "profileMedium": "",
+                    "profileThumb": "",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 698800000000
+                    },
+                    "title": "challenge"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 698800000000
+                },
+                "statsV2": {
+                    "videoCount": "56600021",
+                    "viewCount": "698751619383"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "202507130416307045D076AC3A89C1ABB5",
+                "now": 1752351390000
+            },
+            "log_pb": {
+                "impr_id": "202507130416307045D076AC3A89C1ABB5"
+            },
+            "shareMeta": {
+                "desc": "698800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #challenge",
+                "title": "#challenge sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "comedy",
+        "extraction_time": "2025-07-12 22:16:38",
+        "data": {
+            "challenge": {
+                "id": "1606334392378370",
+                "title": "Comedy",
+                "desc": "Et toi, quelle est la dernière tendance qui t'a fait sourire ? Que tu sois passionné⸱e de stand up, adepte de théatre, expert⸱e de prank ou fan de contenus comiques, partage ton talent et tes connaissances avec la communauté TikTok. Une seule règle, fais-nous (sou)rire !",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 2624600000000
+            },
+            "statsV2": {
+                "videoCount": "920556073",
+                "viewCount": "2624618726424"
+            },
+            "shareMeta": {
+                "desc": "2624600.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #comedy",
+                "title": "#comedy sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "Et toi, quelle est la dernière tendance qui t'a fait sourire ? Que tu sois passionné⸱e de stand up, adepte de théatre, expert⸱e de prank ou fan de contenus comiques, partage ton talent et tes connaissances avec la communauté TikTok. Une seule règle, fais-nous (sou)rire !",
+                    "id": "1606334392378370",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/0dcced42819ed2a882d498615eb2f46e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/0dcced42819ed2a882d498615eb2f46e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/0dcced42819ed2a882d498615eb2f46e.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 2624600000000
+                    },
+                    "title": "Comedy"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 2624600000000
+                },
+                "statsV2": {
+                    "videoCount": "920556073",
+                    "viewCount": "2624618726424"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "202507130416407045D076AC3A89C1B102",
+                "now": 1752351400000
+            },
+            "log_pb": {
+                "impr_id": "202507130416407045D076AC3A89C1B102"
+            },
+            "shareMeta": {
+                "desc": "2624600.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #comedy",
+                "title": "#comedy sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "fashion",
+        "extraction_time": "2025-07-12 22:16:43",
+        "data": {
+            "challenge": {
+                "id": "11885",
+                "title": "fashion",
+                "desc": "",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 764600000000
+            },
+            "statsV2": {
+                "videoCount": "90575373",
+                "viewCount": "764601805036"
+            },
+            "shareMeta": {
+                "desc": "764600.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #fashion",
+                "title": "#fashion sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "",
+                    "id": "11885",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/afe33af93b8d48300bffdb52014a0c39.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/afe33af93b8d48300bffdb52014a0c39.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/afe33af93b8d48300bffdb52014a0c39.png~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 764600000000
+                    },
+                    "title": "fashion"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 764600000000
+                },
+                "statsV2": {
+                    "videoCount": "90575373",
+                    "viewCount": "764601805036"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "2025071304164638C48D1FB9A78AC9526F",
+                "now": 1752351406000
+            },
+            "log_pb": {
+                "impr_id": "2025071304164638C48D1FB9A78AC9526F"
+            },
+            "shareMeta": {
+                "desc": "764600.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #fashion",
+                "title": "#fashion sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "food",
+        "extraction_time": "2025-07-12 22:16:53",
+        "data": {
+            "challenge": {
+                "id": "5718",
+                "title": "food",
+                "desc": "",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 1217800000000
+            },
+            "statsV2": {
+                "videoCount": "52083461",
+                "viewCount": "1217761753566"
+            },
+            "shareMeta": {
+                "desc": "1217800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #food",
+                "title": "#food sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636707043489.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverMedium": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636707043489.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverThumb": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636707043489.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "desc": "",
+                    "id": "5718",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636701103106.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636701103106.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-sg.tiktokcdn.com/tiktok-obj/1616636701103106.JPEG~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 1217800000000
+                    },
+                    "title": "food"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 1217800000000
+                },
+                "statsV2": {
+                    "videoCount": "52083461",
+                    "viewCount": "1217761753566"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "20250713041656C7D347E974642AC7D1AE",
+                "now": 1752351416000
+            },
+            "log_pb": {
+                "impr_id": "20250713041656C7D347E974642AC7D1AE"
+            },
+            "shareMeta": {
+                "desc": "1217800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #food",
+                "title": "#food sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "pets",
+        "extraction_time": "2025-07-12 22:17:04",
+        "data": {
+            "challenge": {
+                "id": "8313",
+                "title": "pets",
+                "desc": "",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 222200000000
+            },
+            "statsV2": {
+                "videoCount": "14996208",
+                "viewCount": "222178715317"
+            },
+            "shareMeta": {
+                "desc": "222200.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #pets",
+                "title": "#pets sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "",
+                    "id": "8313",
+                    "isCommerce": false,
+                    "profileLarger": "",
+                    "profileMedium": "",
+                    "profileThumb": "",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 222200000000
+                    },
+                    "title": "pets"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 222200000000
+                },
+                "statsV2": {
+                    "videoCount": "14996208",
+                    "viewCount": "222178715317"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "202507130417069C74A58E4EF0D0C107CB",
+                "now": 1752351426000
+            },
+            "log_pb": {
+                "impr_id": "202507130417069C74A58E4EF0D0C107CB"
+            },
+            "shareMeta": {
+                "desc": "222200.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #pets",
+                "title": "#pets sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "life hacks",
+        "extraction_time": "2025-07-12 22:17:12",
+        "data": {
+            "challenge": {
+                "id": "325405",
+                "title": "lifehacks",
+                "desc": "Partagez et apprenez des astuces qui facilitent la vie au quotidien!",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 181800000000
+            },
+            "statsV2": {
+                "videoCount": "4462332",
+                "viewCount": "181784848691"
+            },
+            "shareMeta": {
+                "desc": "181800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #lifehacks",
+                "title": "#lifehacks sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/d08ab589449aa36692eab793d0697eb4~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/d08ab589449aa36692eab793d0697eb4~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "coverThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/d08ab589449aa36692eab793d0697eb4~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "desc": "Partagez et apprenez des astuces qui facilitent la vie au quotidien!",
+                    "id": "325405",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/2d55b532710dc0bf9e8e79e73d76e466~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/2d55b532710dc0bf9e8e79e73d76e466~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/2d55b532710dc0bf9e8e79e73d76e466~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 181800000000
+                    },
+                    "title": "lifehacks"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 181800000000
+                },
+                "statsV2": {
+                    "videoCount": "4462332",
+                    "viewCount": "181784848691"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "2025071304171497899B7BD01551C01F4B",
+                "now": 1752351435000
+            },
+            "log_pb": {
+                "impr_id": "2025071304171497899B7BD01551C01F4B"
+            },
+            "shareMeta": {
+                "desc": "181800.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #lifehacks",
+                "title": "#lifehacks sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    },
+    {
+        "keyword": "tutorials",
+        "extraction_time": "2025-07-12 22:17:21",
+        "data": {
+            "challenge": {
+                "id": "456806",
+                "title": "tutorials",
+                "desc": "We want to see all of your #Tutorials.",
+                "isCommerce": false
+            },
+            "stats": {
+                "videoCount": 0,
+                "viewCount": 59500000000
+            },
+            "statsV2": {
+                "videoCount": "1616428",
+                "viewCount": "59471867655"
+            },
+            "shareMeta": {
+                "desc": "59500.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #tutorials",
+                "title": "#tutorials sur TikTok"
+            }
+        },
+        "raw_data": {
+            "challengeInfo": {
+                "challenge": {
+                    "coverLarger": "",
+                    "coverMedium": "",
+                    "coverThumb": "",
+                    "desc": "We want to see all of your #Tutorials.",
+                    "id": "456806",
+                    "isCommerce": false,
+                    "profileLarger": "https://p77-va.tiktokcdn.com/musically-maliva-obj/e244fcea7f0e6b6da3814036f2c38009~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileMedium": "https://p77-va.tiktokcdn.com/musically-maliva-obj/e244fcea7f0e6b6da3814036f2c38009~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "profileThumb": "https://p77-va.tiktokcdn.com/musically-maliva-obj/e244fcea7f0e6b6da3814036f2c38009~tplv-tiktokx-origin.image?dr=13994&t=4d5b0474&ps=933b5bde&shp=81f88b70&shcp=9b759fb9&idc=maliva",
+                    "stats": {
+                        "videoCount": 0,
+                        "viewCount": 59500000000
+                    },
+                    "title": "tutorials"
+                },
+                "challengeAnnouncement": {
+                    "body": "",
+                    "title": ""
+                },
+                "stats": {
+                    "videoCount": 0,
+                    "viewCount": 59500000000
+                },
+                "statsV2": {
+                    "videoCount": "1616428",
+                    "viewCount": "59471867655"
+                }
+            },
+            "extra": {
+                "fatal_item_ids": [],
+                "logid": "20250713041724B8CC88D3E0A5AFBBE7FC",
+                "now": 1752351444000
+            },
+            "log_pb": {
+                "impr_id": "20250713041724B8CC88D3E0A5AFBBE7FC"
+            },
+            "shareMeta": {
+                "desc": "59500.0m vues - Regarde des vidéos courtes géniales créées avec le hashtag tendance #tutorials",
+                "title": "#tutorials sur TikTok"
+            },
+            "statusCode": 0,
+            "status_code": 0,
+            "status_msg": ""
+        }
+    }
+]

@@ -1,0 +1,47 @@
+{
+    "homepage_url": "https://www.zalando.co.uk/women-home/",
+    "delay_between_requests": 3,
+    "categories": {
+        "container_selector": "[data-testid='top-categories-container']",
+        "item_selector": "[data-testid='top-category'] a._ZDS_REF_SCOPE_"
+    },
+    "product_list": {
+        "item_selector": "article.z5x6ht._0xLoFW.JT3_zV",
+        "link_selector": "a._LM.tCiGa7.ZkIJC-",
+        "product_count": "span.voFjEy._2kjxJ6.m3OCL3.HlZ_Tf.jheIXc.Gj7Swn"
+    },
+    "pagination": {
+        "type": "next_button",
+        "selector": "[data-testid='pagination-next']"
+    },
+    "product_details": {
+        "title": "span.OBkCPz.Z82GLX.m3OCL3.HlZ_Tf._5Yd-hZ, h1.OBkCPz.Z82GLX.m3OCL3.HlZ_Tf._5Yd-hZ",
+        "price": "span._4sa1cA.voFjEy, span.voFjEy._2nJK3b",
+        "details_button": "button[aria-expanded][data-testid='pdp-accordion-details'] button, div[data-testid='pdp-accordion-details'] button",
+        "details": ".JAkf7W div.Z1Xqqm",
+        "rating": "p._4sa1cA"
+    },
+    "reviews": {
+        "pop_up": "button.mo6ZnF.K82if3.lXdmf0",
+        "container_selector": "div.mEc19J, div[data-testid='pdp-reviews'], div._6Us0WG",
+        "modal_selectors": [
+            "div.modal[data-testid='pdp-reviews-modal']",
+            "div[role='dialog']", 
+            "div._6Us0WG", 
+            "div.mEc19J"
+        ],
+        "review_item_selector": "div.k9D41m.fPM-yD, div.fPM-yD.k9D41m._4qpPat.H4R7ov",
+        "pagination": {
+            "type": "infinite_scroll",
+            "loading_indicator": "div.loading-more-spinner",
+            "scroll_delay": 1.5
+        },
+        "fields": {
+            "date": "p.voFjEy.lystZ1.m3OCL3.Yb63TQ",
+            "title": "h5._2ZBgf, h5.voFjEy.YZziZ-.m3OCL3.HlZ_Tf._2ZBgf",
+            "content": "p.voFjEy._2kjxJ6.m3OCL3.HlZ_Tf.wTFXcM, p.wTFXcM",
+            "user": "div.qMOFyE h5, div.qMOFyE h5.voFjEy.YZziZ-.m3OCL3.HlZ_Tf"
+        },
+        "max_reviews": 100
+    }
+}

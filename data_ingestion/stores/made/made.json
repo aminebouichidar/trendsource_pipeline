@@ -1,0 +1,41 @@
+{
+    "homepage_url": "https://www.made.com/",
+    "shop_url": "https://www.made.com/shop",
+    "delay_between_requests": 3,
+  
+    "categories": {
+      "container_selector": "[data-testid='snail-trail-container']",
+      "item_selector": "[data-testid='meganav-primarynav-link-shop-all'] a",
+      "visit": true
+    },
+  
+    "product_list": {
+      "item_selector": "[data-testid='plp-product-grid-item']",
+      "link_selector": "a"
+    },
+
+    "pagination": {
+      "type": "infinite_scroll",
+      "scroll_pause_time": 4,
+      "max_scrolls": 1000
+    },
+  
+    "product_details": {
+      "title": "[data-testid='product-title']",
+      "final_price": "[data-testid='product-now-price']",
+      "description": "[data-testid='item-description']",
+      "rating": "h3.MuiTypography-subtitle1",
+      "status": "span.MuiTypography-body2"
+    },
+  
+    "reviews": {
+        "container_selector": "div.pdp-css-148i0gf",
+        "max_reviews": 100,
+        "review_item_selector": ".pdp-css-1fw3gh1 div.MuiGrid-root",
+        "fields": {
+          "date": "p.pdp-css-8t2px6",
+          "text": "p.pdp-css-12nc9go",
+          "author": "span.MuiTypography-body4"
+        }
+    }
+}

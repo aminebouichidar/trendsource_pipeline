@@ -1,0 +1,20 @@
+"total_scraped": 118,
+  "total_products": 80,
+
+
+
+  "total_urls": 804,
+  "saved_at": "2025-07-19 17:47:19"
+
+
+  # Full scraping of all three store sections
+python scraper.py -c farfetch.json -o farfetch_data
+
+# Debug what's found on each store section
+python scraper.py -c farfetch.json --debug-structure
+
+# Check progress across all sections
+python scraper.py -c farfetch.json -o farfetch_data --progress
+
+# Limit categories per section (not total)
+python scraper.py -c farfetch.json -o farfetch_data --max-categories 5
