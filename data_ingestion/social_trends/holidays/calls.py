@@ -48,7 +48,7 @@ def main():
     for year in years:
         holidays[year] = get_public_holidays(year, "GB")
         time.sleep(0.5)
-    saveJson(holidays, "holidays_GB.json")
+    saveJson(holidays, "../../../data/holidays.json")
 
 if __name__ == "__main__":
     main()

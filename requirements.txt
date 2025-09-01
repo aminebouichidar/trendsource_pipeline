@@ -1,0 +1,12 @@
+selenium
+pandas
+numpy
+matplotlib
+scikit-learn
+webdriver-manager
+selenium-wire
+praw
+aiohttp
+torch
+torchvision
+schedule

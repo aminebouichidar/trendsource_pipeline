@@ -569,3 +569,29 @@ Stacktrace:
 2025-07-19 15:55:41,955 - zalando_scraper - INFO - Proxy extension created at /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
 2025-07-19 15:55:41,955 - zalando_scraper - INFO - Proxy extension loaded: /Users/issam/Documents/AI/final_version/curry/proxy_auth_plugin
 2025-07-19 15:55:41,956 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-08-31 21:57:50,325 - zalando_scraper - INFO - Config loaded from curry.json
+2025-08-31 21:57:50,327 - zalando_scraper - INFO - Setting up proxy configuration: geo.iproyal.com:12321
+2025-08-31 21:57:50,329 - zalando_scraper - INFO - Proxy extension created at C:\Users\root\Desktop\AI_Folder\data_ingestion\stores\curry\proxy_auth_plugin
+2025-08-31 21:57:50,330 - zalando_scraper - INFO - Proxy extension loaded: C:\Users\root\Desktop\AI_Folder\data_ingestion\stores\curry\proxy_auth_plugin
+2025-08-31 21:57:50,383 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-08-31 21:57:57,476 - zalando_scraper - INFO - Testing proxy connection...
+2025-08-31 21:58:01,059 - zalando_scraper - INFO - Current IP response: {
+  "origin": "196.75.237.241"
+}
+2025-08-31 21:58:01,059 - zalando_scraper - INFO - Current IP address: 196.75.237.241
+2025-08-31 21:58:01,060 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-08-31 21:58:08,504 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/sitemap
+2025-08-31 21:58:21,153 - zalando_scraper - INFO - 
+==================================================
+2025-08-31 21:58:21,153 - zalando_scraper - INFO - START PROCESSING CATEGORY: Laundry
+2025-08-31 21:58:21,153 - zalando_scraper - INFO - URL: https://www.currys.co.uk/appliances/laundry
+2025-08-31 21:58:21,154 - zalando_scraper - INFO - ==================================================
+2025-08-31 21:58:21,154 - zalando_scraper - INFO - Subcategories enabled - attempting to scrape...
+2025-08-31 21:58:21,154 - zalando_scraper - INFO - Visit category page before scraping subcategories: False
+2025-08-31 21:58:21,154 - zalando_scraper - INFO - Getting subcategories directly from current page
+2025-08-31 21:58:21,154 - zalando_scraper - INFO - Attempting to scrape subcategories for 'Laundry' from current page
+2025-08-31 21:58:22,170 - zalando_scraper - INFO - Found 1 potential subcategory elements
+2025-08-31 21:58:22,229 - zalando_scraper - INFO - Added subcategory: Washing machines (https://www.currys.co.uk/appliances/laundry/washing-machines)
+2025-08-31 21:58:22,229 - zalando_scraper - INFO - Found 1 subcategories. Skip main category: False
+2025-08-31 21:58:22,229 - zalando_scraper - INFO - Processing main category: Laundry
+2025-08-31 21:58:28,798 - zalando_scraper - INFO - Navigated to https://www.currys.co.uk/appliances/laundry

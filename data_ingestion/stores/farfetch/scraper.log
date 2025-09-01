@@ -37627,3 +37627,38 @@ Stacktrace:
 12  chromedriver                        0x00000001021cf664 chromedriver + 79460
 13  dyld                                0x000000019eb12b98 start + 6076
 
+2025-08-31 22:06:48,651 - zalando_scraper - INFO - Config loaded from farfetch.json
+2025-08-31 22:06:48,659 - zalando_scraper - INFO - Cleaned existing ChromeDriver installations
+2025-08-31 22:06:56,229 - zalando_scraper - INFO - WebDriver initialized successfully
+2025-08-31 22:06:56,229 - zalando_scraper - INFO - No existing data files found, starting fresh
+2025-08-31 22:06:56,230 - zalando_scraper - INFO - ============================================================
+2025-08-31 22:06:56,230 - zalando_scraper - INFO - PHASE 1: COLLECTING ALL PRODUCT URLs
+2025-08-31 22:06:56,230 - zalando_scraper - INFO - ============================================================
+2025-08-31 22:06:56,231 - zalando_scraper - INFO - 
+============================================================
+2025-08-31 22:06:56,231 - zalando_scraper - INFO - PROCESSING STORE SECTION: https://www.farfetch.com/uk/shopping/women/items.aspx
+2025-08-31 22:06:56,231 - zalando_scraper - INFO - ============================================================
+2025-08-31 22:06:56,231 - zalando_scraper - INFO - Processing Women section
+2025-08-31 22:07:03,966 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/shopping/women/items.aspx
+2025-08-31 22:07:05,276 - zalando_scraper - INFO - Found 11 valid categories
+2025-08-31 22:07:05,277 - zalando_scraper - INFO - Found 11 categories in Women section
+2025-08-31 22:07:05,277 - zalando_scraper - INFO - 
+----------------------------------------
+2025-08-31 22:07:05,277 - zalando_scraper - INFO - Women - Category 1/11: -20%
+2025-08-31 22:07:05,277 - zalando_scraper - INFO - URL: https://www.farfetch.com/uk/promotions/women/farfetch-deal
+2025-08-31 22:07:05,277 - zalando_scraper - INFO - ----------------------------------------
+2025-08-31 22:07:13,169 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal
+2025-08-31 22:07:22,789 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=2
+2025-08-31 22:07:32,681 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=3
+2025-08-31 22:07:42,874 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=4
+2025-08-31 22:07:53,467 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=5
+2025-08-31 22:08:03,685 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=6
+2025-08-31 22:08:13,669 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=7
+2025-08-31 22:08:23,635 - zalando_scraper - INFO - Navigated to https://www.farfetch.com/uk/promotions/women/farfetch-deal?page=8
+2025-08-31 22:08:25,234 - zalando_scraper - INFO - 
+Received signal 2. Saving data and shutting down gracefully...
+2025-08-31 22:08:25,235 - zalando_scraper - INFO - No data to save.
+2025-08-31 22:08:25,252 - zalando_scraper - INFO - Saved URLs checkpoint with 0 URLs
+2025-08-31 22:08:25,253 - zalando_scraper - INFO - Saved progress checkpoint: 0 URLs scraped
+2025-08-31 22:08:41,627 - zalando_scraper - INFO - WebDriver closed successfully
+2025-08-31 22:08:57,971 - zalando_scraper - INFO - WebDriver closed successfully
